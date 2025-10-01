@@ -9,7 +9,7 @@
 ### PC specifications
 - OS: Windows 11 Pro with Ubuntu 24.04 (WSL)
 - CPU: Intel i5 13400f
-- GPU: Nvidia RTX 4060ti 16GB
+- GPU: Nvidia RTX 5060ti 16GB
 - Memory: 32GB
 - Edge Device: Jetson Nano Developer Kit B01
 ### Summary
