@@ -2,18 +2,17 @@
 - Real Name: Hoang Gia Huy
 - English Name: Ausar
 - Email: ausarhuy@gmail.com
-- Current job: Data Scientist at TMA solutions
+- Current job: AI Engineer at TMA solutions
+### PC specifications
+- OS: Windows and Ubuntu (WSL)
+- Mainboard: B760M TUF Plus
+- CPU: Intel i5 13600k
+- GPU: Nvidia RTX 5060ti 16GB
+- Memory: 2x16GB 3600MHz
+- Edge Device: Jetson Nano Developer Kit B01
 ### Education
 - 2018 - 2024: [B.Sc. in Computer Science - Ton Duc Thang University](https://www.linkedin.com/school/ton-duc-thang-university/?originalSubdomain=vn)
 - 2022 - 2023: [TDTU's AI lab](https://sites.google.com/view/ailab-tdtu)
-### PC specifications
-- OS: Windows 11 Pro with Ubuntu 24.04 (WSL)
-- CPU: Intel i5 13400f
-- GPU: Nvidia RTX 5060ti 16GB
-- Memory: 32GB
-- Edge Device: Jetson Nano Developer Kit B01
-### Summary
-As an AI engineer with two years of experience, my primary focus would involve developing and deploying natural language processing (NLP) applications. I have a strong foundation in Python and experience with C and Java. My responsibilities would include building and maintaining backend infrastructure using frameworks like Flask or FastAPI. I’d also utilize containerization tools like Docker for efficient deployment. Leveraging my expertise in training AI models, I’d create intelligent systems capable of understanding and generating human language.
 ### Certifications/Qualifications
 - [Machine learning Coursera](https://coursera.org/share/7d1a910c51a1218e6a9d3d516a9f6554)
 - [Deep learning Coursera](https://coursera.org/share/697dad03c3b610146a57800048f7fc99)
@@ -33,7 +32,7 @@ As an AI engineer with two years of experience, my primary focus would involve d
 
 ### Socials
 
-<p align="left"> <a href="https://www.facebook.com/ausar2k" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/ausarhuy" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/gia-huy-4aa598199/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+<p align="left"> <a href="https://www.facebook.com/ausar2k" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/ausarhuy" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/ausarhuy/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
 
 ### Badges
 
