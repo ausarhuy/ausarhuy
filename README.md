@@ -5,10 +5,11 @@
 - Current job: AI Engineer at TMA solutions
 ### PC specifications
 - OS: Windows and Ubuntu (WSL)
-- Mainboard: B760M TUF Plus
-- CPU: Intel i5 13600k
-- GPU: Nvidia RTX 5060ti 16GB
-- Memory: 2x16GB 3600MHz
+- Mainboard: Z890 TUF Plus
+- CPU: Intel ultra 7 270l plus
+- GPU: Nvidia RTX 5070ti 16GB
+- Memory: Gskill Trident z5 2x16GB 7800mhz cl36
+- PSU: Corsair RM850x ATX 3.1
 - Edge Device: Jetson Nano Developer Kit B01
 ### Education
 - 2018 - 2024: [B.Sc. in Computer Science - Ton Duc Thang University](https://www.linkedin.com/school/ton-duc-thang-university/?originalSubdomain=vn)
