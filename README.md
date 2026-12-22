@@ -5,8 +5,8 @@
 - Current job: AI Engineer at TMA solutions
 ### PC specifications
 - OS: Windows and Ubuntu (WSL)
-- Mainboard: Z890 TUF Plus
-- CPU: Intel ultra 7 270l plus
+- Mainboard: Asus Z890 TUF Plus
+- CPU: Intel ultra 7 270k plus
 - GPU: Nvidia RTX 5070ti 16GB
 - Memory: Gskill Trident z5 2x16GB 7800mhz cl36
 - PSU: Corsair RM850x ATX 3.1
